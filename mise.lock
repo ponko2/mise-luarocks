@@ -3,7 +3,7 @@
 lockfile_version = 5
 
 [[tools."aqua:Kampfkarren/selene/light"]]
-version = "0.32.0"
+version = "0.33.0"
 backend = "aqua:Kampfkarren/selene/light"
 specifiers = ["latest"]
 unsupported_platforms = [
@@ -12,29 +12,34 @@ unsupported_platforms = [
 ]
 
 [tools."aqua:Kampfkarren/selene/light"."platforms.linux-x64"]
-checksum = "sha256:ee5b3050dfff782f5c624b5f5eec9f205098333e1f8f55b7977ef75e5c594b1a"
-url = "https://github.com/Kampfkarren/selene/releases/download/0.32.0/selene-light-0.32.0-linux.zip"
-url_api = "https://api.github.com/repos/Kampfkarren/selene/releases/assets/604285135"
+checksum = "sha256:1c635dbe8fa039b703d0d4e1bd8e57e156cfd09a9785cdcbcda8f7be8648936d"
+checksum_source = "mise-versions"
+url = "https://github.com/Kampfkarren/selene/releases/download/0.33.0/selene-light-0.33.0-linux.zip"
+url_api = "https://api.github.com/repos/Kampfkarren/selene/releases/assets/814219220"
 
 [tools."aqua:Kampfkarren/selene/light"."platforms.linux-x64-musl"]
-checksum = "sha256:ee5b3050dfff782f5c624b5f5eec9f205098333e1f8f55b7977ef75e5c594b1a"
-url = "https://github.com/Kampfkarren/selene/releases/download/0.32.0/selene-light-0.32.0-linux.zip"
-url_api = "https://api.github.com/repos/Kampfkarren/selene/releases/assets/604285135"
+checksum = "sha256:1c635dbe8fa039b703d0d4e1bd8e57e156cfd09a9785cdcbcda8f7be8648936d"
+checksum_source = "mise-versions"
+url = "https://github.com/Kampfkarren/selene/releases/download/0.33.0/selene-light-0.33.0-linux.zip"
+url_api = "https://api.github.com/repos/Kampfkarren/selene/releases/assets/814219220"
 
 [tools."aqua:Kampfkarren/selene/light"."platforms.macos-arm64"]
-checksum = "sha256:667e2d9fedaf2d0f2d83f21dafaca8dcd04ab9f25f7aa7fd0da9988eea1d0c47"
-url = "https://github.com/Kampfkarren/selene/releases/download/0.32.0/selene-light-0.32.0-macos.zip"
-url_api = "https://api.github.com/repos/Kampfkarren/selene/releases/assets/604285201"
+checksum = "sha256:c5b1bd326a0cf291212f4209e7bd70c8f280036961f484953ada207689d77711"
+checksum_source = "mise-versions"
+url = "https://github.com/Kampfkarren/selene/releases/download/0.33.0/selene-light-0.33.0-macos.zip"
+url_api = "https://api.github.com/repos/Kampfkarren/selene/releases/assets/814219559"
 
 [tools."aqua:Kampfkarren/selene/light"."platforms.macos-x64"]
-checksum = "sha256:667e2d9fedaf2d0f2d83f21dafaca8dcd04ab9f25f7aa7fd0da9988eea1d0c47"
-url = "https://github.com/Kampfkarren/selene/releases/download/0.32.0/selene-light-0.32.0-macos.zip"
-url_api = "https://api.github.com/repos/Kampfkarren/selene/releases/assets/604285201"
+checksum = "sha256:c5b1bd326a0cf291212f4209e7bd70c8f280036961f484953ada207689d77711"
+checksum_source = "mise-versions"
+url = "https://github.com/Kampfkarren/selene/releases/download/0.33.0/selene-light-0.33.0-macos.zip"
+url_api = "https://api.github.com/repos/Kampfkarren/selene/releases/assets/814219559"
 
 [tools."aqua:Kampfkarren/selene/light"."platforms.windows-x64"]
-checksum = "sha256:dfe9eb37c66cd3833afb148510e67cf38941393dce918728f1f36cedb57a4d06"
-url = "https://github.com/Kampfkarren/selene/releases/download/0.32.0/selene-light-0.32.0-windows.zip"
-url_api = "https://api.github.com/repos/Kampfkarren/selene/releases/assets/604285170"
+checksum = "sha256:b4b34b45b65ef48936bc414d37d31c6827e936adc6a8cd4370753bf32ce7635a"
+checksum_source = "mise-versions"
+url = "https://github.com/Kampfkarren/selene/releases/download/0.33.0/selene-light-0.33.0-windows.zip"
+url_api = "https://api.github.com/repos/Kampfkarren/selene/releases/assets/814219423"
 
 [[tools."aqua:owenlamont/ryl"]]
 version = "0.30.0"
