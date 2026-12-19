@@ -23,17 +23,9 @@ stylua = "latest"
 version = "1.2.0-1"
 depends = ["lua"]
 
-[tasks.ci]
-description = "Run all CI checks"
-depends = ["lint", "test"]
-
 [tasks.format]
 description = "Format Lua scripts"
 run = "stylua metadata.lua hooks/"
-
-[tasks.lint]
-description = "Lint Lua scripts and GitHub Actions using hk"
-run = "hk check{% if env.CI == 'true' %} --github-annotations{% endif %}"
 
 [tasks.lint-fix]
 description = "Fix linting issues"
