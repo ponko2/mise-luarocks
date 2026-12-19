@@ -10,6 +10,30 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
   cancel-in-progress: true
 jobs:
+  commitlint:
+    name: commitlint
+    if: ${{ github.event_name == 'pull_request' }}
+    runs-on: ubuntu-26.04
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 50 # Assume PRs are less than 50 commits
+          filter: blob:none
+          persist-credentials: false
+      - name: Set up mise
+        uses: jdx/mise-action@v5.6.0
+        with:
+          cache_save: false
+      - name: Validate all commits from PR
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: commitlint --from "$BASE_SHA" --to "$HEAD_SHA" --verbose
+        shell: bash
   ci:
     name: CI
     strategy:
