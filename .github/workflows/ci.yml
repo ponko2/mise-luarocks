@@ -28,7 +28,7 @@ jobs:
         uses: jdx/mise-action@v5.6.0
       - name: Run CI
         env:
+          ARBITRE_ONLINE: 1
           GITHUB_TOKEN: ${{ github.token }}
-          JACTIONLINT_ONLINE: 1
         run: mise run ci
         shell: bash
