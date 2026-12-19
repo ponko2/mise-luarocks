@@ -84,8 +84,5 @@ jobs:
       - name: Set up mise
         uses: jdx/mise-action@v5.6.0
       - name: Run Test
-        env:
-          ARBITRE_ONLINE: 1
-          GITHUB_TOKEN: ${{ github.token }}
         run: mise run test
         shell: bash
