@@ -1,1 +1,2 @@
 profile: pedantic
+strict-exit: true
