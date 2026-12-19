@@ -10,6 +10,20 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
   cancel-in-progress: true
 jobs:
+  required:
+    name: "Required Checks: CI"
+    if: ${{ always() }}
+    needs:
+      - commitlint
+      - hk
+      - test
+    runs-on: ubuntu-slim
+    timeout-minutes: 15
+    steps:
+      - name: Fail if any required jobs failed or cancelled
+        if: ${{ contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') }}
+        run: exit 1
+        shell: bash
   commitlint:
     name: commitlint
     if: ${{ github.event_name == 'pull_request' }}
