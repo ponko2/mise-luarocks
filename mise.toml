@@ -6,7 +6,7 @@ luarocks = "./"
 
 [tools]
 "aqua:Kampfkarren/selene/light" = "latest"
-"aqua:owenlamont/ryl" = "latest"
+"github:owenlamont/ryl" = "latest"
 "npm:@commitlint/cli" = "latest"
 arbitre = "latest"
 editorconfig-checker = "latest"
