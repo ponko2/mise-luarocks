@@ -11,43 +11,36 @@ specifiers = ["latest"]
 checksum = "sha256:e0adaa491c40591e6220c27c305124bcf9dde8d0c8dfd9264965a92e7b893156"
 url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_linux_arm64.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
-tree = "v1-sha256:80b940c3a427b6dc999749eac6d3a85d18d804ebf8ba19aff6029bdbc82feb4f;options=0d7492bde6d31ede"
 
 [tools.arbitre."platforms.linux-arm64-musl"]
 checksum = "sha256:e0adaa491c40591e6220c27c305124bcf9dde8d0c8dfd9264965a92e7b893156"
 url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_linux_arm64.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
-tree = "v1-sha256:80b940c3a427b6dc999749eac6d3a85d18d804ebf8ba19aff6029bdbc82feb4f;options=0d7492bde6d31ede"
 
 [tools.arbitre."platforms.linux-x64"]
 checksum = "sha256:158fc62366da34cf3461e2b606ca64026c62bbc1c85b2e4b97d31a64ed9a13e9"
 url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_linux_amd64.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
-tree = "v1-sha256:af111f7385c585e7ecfeec0513ff3917fe287c67a9b985af3dd38aa8131ae62f;options=0d7492bde6d31ede"
 
 [tools.arbitre."platforms.linux-x64-musl"]
 checksum = "sha256:158fc62366da34cf3461e2b606ca64026c62bbc1c85b2e4b97d31a64ed9a13e9"
 url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_linux_amd64.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
-tree = "v1-sha256:af111f7385c585e7ecfeec0513ff3917fe287c67a9b985af3dd38aa8131ae62f;options=0d7492bde6d31ede"
 
 [tools.arbitre."platforms.macos-arm64"]
 checksum = "sha256:930459d98e3006c5d1db3758971975f080d2e49600415a48c856d95f023f52e4"
 url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_darwin_arm64.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
-tree = "v1-sha256:106d389ed64b79398c9186ccdeaa15f49b64f9652f4b617b50c3361e486cbb2d;options=0d7492bde6d31ede"
 
 [tools.arbitre."platforms.macos-x64"]
 checksum = "sha256:577a2c74be1db0b5051e024729a4c13ed2502eeb9cd6c3e703c5f6d57ba8cfcc"
 url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_darwin_amd64.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
-tree = "v1-sha256:eaaec21532c844d8757ec7ddfcdc994a39695e7f9a213e5c75e5f2bb7433ca51;options=0d7492bde6d31ede"
 
 [tools.arbitre."platforms.windows-x64"]
 checksum = "sha256:90d7462c40342aff12c4205a388a400aa91ebeda896801b99ade879dbbd8f2fa"
 url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_windows_amd64.zip"
 signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
-tree = "windows-v1-sha256:a413dc5dc3fdc17b42a632107e58b9bf0a7df9fd046c4c7ed9d8be7c12c2b095;options=0d7492bde6d31ede"
 
 [[tools.editorconfig-checker]]
 version = "4.1.0"
@@ -202,51 +195,45 @@ provenance = "github-attestations"
 tree = "windows-v1-sha256:a1c8c07b87c4668f759faf464b38dc4778692074bd4310e3c5ae4b26a5cc86fc"
 
 [[tools.hk]]
-version = "2.18.0"
+version = "2.19.0"
 backend = "packslip:github.com/jdx/hk"
 specifiers = ["latest"]
 unsupported_platforms = ["macos-x64"]
 
 [tools.hk."platforms.linux-arm64"]
-checksum = "sha256:d5e23a3802b83561bee53e7857ba770992a38b69618ee2c6e191e3255e68a521"
-url = "https://github.com/jdx/hk/releases/download/v2.18.0/hk-aarch64-unknown-linux-gnu.tar.gz"
+checksum = "sha256:5b16a2f265e81d4e14646822481cda86762af649575f4686dd056d0c1db96d9a"
+url = "https://github.com/jdx/hk/releases/download/v2.19.0/hk-aarch64-unknown-linux-gnu.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/hk/.github/workflows/release.yml"
-tree = "v1-sha256:a5101512bfaf54fa7632f75d026e552d92eb3e48cd66ce015b8edb0ce2bc3ec1;options=8701ec49f0739e1a"
 repository_ids = { repository = "922514152" }
 
 [tools.hk."platforms.linux-arm64-musl"]
-checksum = "sha256:2ab68ee327afab245e27dc841b3255b1994f33c0f30a613c90feb922207f8143"
-url = "https://github.com/jdx/hk/releases/download/v2.18.0/hk-aarch64-unknown-linux-musl.tar.gz"
+checksum = "sha256:04e21825b5730a930fde14f0939ae9a37c3a6ad2f485ee7dd318658ce7754539"
+url = "https://github.com/jdx/hk/releases/download/v2.19.0/hk-aarch64-unknown-linux-musl.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/hk/.github/workflows/release.yml"
-tree = "v1-sha256:0e876d36d9ae99f62ab21f07ae4b9a4bb46d412d552abe1561017bfb2ab738d8;options=8701ec49f0739e1a"
 repository_ids = { repository = "922514152" }
 
 [tools.hk."platforms.linux-x64"]
-checksum = "sha256:f9e7474101c07082c5c2f527a133099429d744fe82d8cc5f61f58e5e1095e6dd"
-url = "https://github.com/jdx/hk/releases/download/v2.18.0/hk-x86_64-unknown-linux-gnu.tar.gz"
+checksum = "sha256:3ce40379a3889c7b8459dc68d6f266619c92367c277564543511fe1ae0dc7e07"
+url = "https://github.com/jdx/hk/releases/download/v2.19.0/hk-x86_64-unknown-linux-gnu.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/hk/.github/workflows/release.yml"
-tree = "v1-sha256:2883d7b85c0a640e098d7f0ccc3157d434ed6162c0fa412e98621c671b4f9d97;options=8701ec49f0739e1a"
 repository_ids = { repository = "922514152" }
 
 [tools.hk."platforms.linux-x64-musl"]
-checksum = "sha256:b541ae9b27bd5dfe7441c11d193e6ed284433faa468b27c1531206b18b0c0dad"
-url = "https://github.com/jdx/hk/releases/download/v2.18.0/hk-x86_64-unknown-linux-musl.tar.gz"
+checksum = "sha256:b72afdddd7d42f178ec5a48254ae8385f70504fd02479d3cc2a0063958644c53"
+url = "https://github.com/jdx/hk/releases/download/v2.19.0/hk-x86_64-unknown-linux-musl.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/hk/.github/workflows/release.yml"
-tree = "v1-sha256:daa8f29277002c50dbfb6c1897924c7c54ceea082ee4aa376b83ebbc6836dccd;options=8701ec49f0739e1a"
 repository_ids = { repository = "922514152" }
 
 [tools.hk."platforms.macos-arm64"]
-checksum = "sha256:89beae745e524c261604c859eee0e90cff079dd5642dd89d71422eea5c5daa01"
-url = "https://github.com/jdx/hk/releases/download/v2.18.0/hk-aarch64-apple-darwin.tar.gz"
+checksum = "sha256:f3c3926c9ad6d2973a4fb84eab7aca28c6bf678731a6a578d069764bf3224682"
+url = "https://github.com/jdx/hk/releases/download/v2.19.0/hk-aarch64-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/hk/.github/workflows/release.yml"
-tree = "v1-sha256:2f07dafe3097a7f807160fa52ae50e73abd4d77b4c0a3755e01018530d065381;options=8701ec49f0739e1a"
 repository_ids = { repository = "922514152" }
 
 [tools.hk."platforms.windows-x64"]
-checksum = "sha256:d5befdfb06ebf9252415e6dcaff6060169fd83695586c77e19d5dc2427733647"
-url = "https://github.com/jdx/hk/releases/download/v2.18.0/hk-x86_64-pc-windows-msvc.zip"
+checksum = "sha256:bbb896def8e4ff6762776cbe27f5bf25de07ddc9b0ec44b6ba737d6426e0f545"
+url = "https://github.com/jdx/hk/releases/download/v2.19.0/hk-x86_64-pc-windows-msvc.zip"
 signer = "sigstore-oidc:https://github.com/jdx/hk/.github/workflows/release.yml"
-tree = "windows-v1-sha256:233d71923cf21748252b4ff6ed68e0b6430a06ef31ee0e88d13a873987dc6516;options=8701ec49f0739e1a"
 repository_ids = { repository = "922514152" }
 
 [[tools.lua]]
@@ -333,12 +320,6 @@ tree = "windows-v1-sha256:aa54ce8e27e56c147f8b4db247866ae501b9a410989284db2c892e
 version = "1.2.0-1"
 backend = "luarocks:luacheck"
 specifiers = ["1.2.0-1"]
-
-[[tools."npm:@commitlint/cli"]]
-version = "21.3.0"
-aube = { path = ".mise/locks/npm-commitlint-cli/21.3.0", digest = "sha256:762718747a20ed31b5a9bda723fe31d8c0bd26c3f0f202c1c799adb8d2641ed4" }
-backend = "npm:@commitlint/cli"
-specifiers = ["latest"]
 
 [[tools.oxfmt]]
 version = "0.84.0"
