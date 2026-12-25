@@ -6,7 +6,6 @@ luarocks = "./"
 
 [tools]
 "github:owenlamont/ryl" = "latest"
-"npm:@commitlint/cli" = "latest"
 arbitre = "latest"
 editorconfig-checker = "latest"
 hk = "latest"

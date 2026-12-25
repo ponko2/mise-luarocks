@@ -11,43 +11,36 @@ specifiers = ["latest"]
 checksum = "sha256:e0adaa491c40591e6220c27c305124bcf9dde8d0c8dfd9264965a92e7b893156"
 url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_linux_arm64.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
-tree = "v1-sha256:80b940c3a427b6dc999749eac6d3a85d18d804ebf8ba19aff6029bdbc82feb4f;options=0d7492bde6d31ede"
 
 [tools.arbitre."platforms.linux-arm64-musl"]
 checksum = "sha256:e0adaa491c40591e6220c27c305124bcf9dde8d0c8dfd9264965a92e7b893156"
 url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_linux_arm64.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
-tree = "v1-sha256:80b940c3a427b6dc999749eac6d3a85d18d804ebf8ba19aff6029bdbc82feb4f;options=0d7492bde6d31ede"
 
 [tools.arbitre."platforms.linux-x64"]
 checksum = "sha256:158fc62366da34cf3461e2b606ca64026c62bbc1c85b2e4b97d31a64ed9a13e9"
 url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_linux_amd64.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
-tree = "v1-sha256:af111f7385c585e7ecfeec0513ff3917fe287c67a9b985af3dd38aa8131ae62f;options=0d7492bde6d31ede"
 
 [tools.arbitre."platforms.linux-x64-musl"]
 checksum = "sha256:158fc62366da34cf3461e2b606ca64026c62bbc1c85b2e4b97d31a64ed9a13e9"
 url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_linux_amd64.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
-tree = "v1-sha256:af111f7385c585e7ecfeec0513ff3917fe287c67a9b985af3dd38aa8131ae62f;options=0d7492bde6d31ede"
 
 [tools.arbitre."platforms.macos-arm64"]
 checksum = "sha256:930459d98e3006c5d1db3758971975f080d2e49600415a48c856d95f023f52e4"
 url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_darwin_arm64.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
-tree = "v1-sha256:106d389ed64b79398c9186ccdeaa15f49b64f9652f4b617b50c3361e486cbb2d;options=0d7492bde6d31ede"
 
 [tools.arbitre."platforms.macos-x64"]
 checksum = "sha256:577a2c74be1db0b5051e024729a4c13ed2502eeb9cd6c3e703c5f6d57ba8cfcc"
 url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_darwin_amd64.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
-tree = "v1-sha256:eaaec21532c844d8757ec7ddfcdc994a39695e7f9a213e5c75e5f2bb7433ca51;options=0d7492bde6d31ede"
 
 [tools.arbitre."platforms.windows-x64"]
 checksum = "sha256:90d7462c40342aff12c4205a388a400aa91ebeda896801b99ade879dbbd8f2fa"
 url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_windows_amd64.zip"
 signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
-tree = "windows-v1-sha256:a413dc5dc3fdc17b42a632107e58b9bf0a7df9fd046c4c7ed9d8be7c12c2b095;options=0d7492bde6d31ede"
 
 [[tools.editorconfig-checker]]
 version = "4.1.0"
@@ -327,12 +320,6 @@ tree = "windows-v1-sha256:aa54ce8e27e56c147f8b4db247866ae501b9a410989284db2c892e
 version = "1.2.0-1"
 backend = "luarocks:luacheck"
 specifiers = ["1.2.0-1"]
-
-[[tools."npm:@commitlint/cli"]]
-version = "21.3.0"
-aube = { path = ".mise/locks/npm-commitlint-cli/21.3.0", digest = "sha256:762718747a20ed31b5a9bda723fe31d8c0bd26c3f0f202c1c799adb8d2641ed4" }
-backend = "npm:@commitlint/cli"
-specifiers = ["latest"]
 
 [[tools.oxfmt]]
 version = "0.84.0"
